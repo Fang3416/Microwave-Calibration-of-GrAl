@@ -1,0 +1,17 @@
+GrAl grain-size analysis  -  2 image(s)
+Folder : C:\Users\kleva\OneDrive\Desktop\TEM Pics\TEM Analysis\
+Method : rolling-ball 3 nm, sigma 0.5 nm, Otsu threshold, watershed=1
+--------------------------------------------------------------
+Cooled_Sample:
+   pixel size 0.08088 nm   field of view 145.9 x 144.3 nm
+   rolling ball 37 px, sigma 6.18 px, mask coverage 14.5 %
+   n = 401   ECD mean 2.78 +/- 1.35 nm   median 2.38 nm
+   D10 1.38   D90 4.59   Feret 3.67 nm   circularity 0.77
+Room_Temp_Sample:
+   pixel size 0.04102 nm   field of view 23.8 x 67.1 nm
+   rolling ball 73 px, sigma 12.19 px, mask coverage 7.9 %
+   n = 15   ECD mean 2.91 +/- 1.44 nm   median 2.20 nm
+   D10 1.38   D90 4.94   Feret 3.94 nm   circularity 0.74
+--------------------------------------------------------------
+Done. Results written to:
+C:\Users\kleva\OneDrive\Desktop\TEM Pics\TEM Analysis\GrainAnalysis\
